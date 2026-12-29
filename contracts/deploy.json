@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "CalabashGiftc720",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
